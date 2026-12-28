@@ -1,0 +1,8 @@
+name=Golf Cart
+id=GolfCartB42
+author=
+modversion=1.0.0
+versionMin=42.0.0
+poster=poster.png
+icon=icon.png
+description=Adds a quiet, open-air 2-seater electric golf cart (Base.GolfCart) with a rear cargo rack, fill stages, and generator or car battery recharging.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>GolfCart_EnterLeft</m_Name>
+	<m_AnimName>Bob_Seated_StandUp_L</m_AnimName>
+	<m_AnimReverse>true</m_AnimReverse>
+	<m_Priority>10</m_Priority>
+	<m_Looped>false</m_Looped>
+	<m_BlendTime>0.10</m_BlendTime>
+	<m_BlendOutTime>0.00</m_BlendOutTime>
+	<m_SpeedScale>1.60</m_SpeedScale>
+	<m_Conditions x_name="22b5e9c3-7c8f-4d20-9a14-3b0e6f5d8c02">
+		<m_Name>GolfCartSeated</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+	<m_Conditions x_name="33c6f0d4-8d9a-4e31-ab25-4c1f7a6e9d03">
+		<m_Name>GolfCartSeatSide</m_Name>
+		<m_Type>STRING</m_Type>
+		<m_Value>Left</m_Value>
+	</m_Conditions>
+	<m_Events x_name="44d7a1e5-9e0b-4f42-bc36-5d2a8b7f0e04">
+		<m_EventName>SetVariable</m_EventName>
+		<m_Time>End</m_Time>
+		<m_ParameterValue>EnterAnimationFinished=true</m_ParameterValue>
+	</m_Events>
+</animNode>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>GolfCart_PassengerShove</m_Name>
+	<m_AnimName>Bob_SatChair</m_AnimName>
+	<m_Priority>15</m_Priority>
+	<m_Looped>false</m_Looped>
+	<m_BlendTime>0.15</m_BlendTime>
+	<m_EarlyTransitionOut>true</m_EarlyTransitionOut>
+	<m_SpeedScale>1.20</m_SpeedScale>
+	<m_Conditions x_name="2b7e81f4-3c59-4a12-8d64-9e1f0a3b7c03">
+		<m_Name>GolfCartPassenger</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+	<m_Events x_name="6c3d52a8-8e14-4f61-9b72-1d4e8c5a2f04">
+		<m_EventName>ShoveAnim</m_EventName>
+		<m_Time>Start</m_Time>
+		<m_ParameterValue>TRUE</m_ParameterValue>
+	</m_Events>
+	<m_Events x_name="8f1a94b6-4d27-4c38-a053-7b9c2e6d1a05">
+		<m_EventName>ShoveAnim</m_EventName>
+		<m_Time>End</m_Time>
+		<m_ParameterValue>FALSE</m_ParameterValue>
+	</m_Events>
+</animNode>

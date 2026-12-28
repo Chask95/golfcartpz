@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>GolfCart_PassengerAim</m_Name>
+	<m_AnimName>Bob_SatChair</m_AnimName>
+	<m_Priority>15</m_Priority>
+	<m_BlendTime>0.20</m_BlendTime>
+	<m_SpeedScale>0.80</m_SpeedScale>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_Conditions x_name="5d8a14c2-9f30-4e77-b128-6a0c3e9d4f02">
+		<m_Name>GolfCartPassenger</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+</animNode>

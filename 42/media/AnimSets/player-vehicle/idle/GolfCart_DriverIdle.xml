@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>GolfCart_DriverIdle</m_Name>
+	<m_AnimName>Bob_IdleDriving</m_AnimName>
+	<m_Priority>10</m_Priority>
+	<m_BlendTime>0.01</m_BlendTime>
+	<m_BlendOutTime>0.00</m_BlendOutTime>
+	<m_SpeedScale>0.80</m_SpeedScale>
+	<m_Conditions x_name="11a4f8d2-6b7e-4c19-8f03-2a9d5e4c7b01">
+		<m_Name>GolfCartDriver</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+</animNode>

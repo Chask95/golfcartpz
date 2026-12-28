@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animNode>
+	<m_Name>GolfCart_SeatedAim</m_Name>
+	<m_AnimName>Bob_IdleDriving</m_AnimName>
+	<m_Priority>10</m_Priority>
+	<m_BlendTime>0.20</m_BlendTime>
+	<m_SpeedScale>0.80</m_SpeedScale>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_Conditions x_name="7c9e21f0-4a83-4d2e-9b14-6f3a81e2c501">
+		<m_Name>GolfCartDriver</m_Name>
+		<m_Type>BOOL</m_Type>
+		<m_BoolValue>true</m_BoolValue>
+	</m_Conditions>
+</animNode>

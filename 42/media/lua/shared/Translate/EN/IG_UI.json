@@ -1,0 +1,17 @@
+{
+    "IGUI_VehicleNameGolfCart": "Golf Cart",
+    "IGUI_GolfCart_ChargeMenu": "Golf Cart Charge (%1%%)",
+    "IGUI_GolfCart_RechargeGenerator": "Recharge Golf Cart (Generator)",
+    "IGUI_GolfCart_RechargeBattery": "Recharge Golf Cart (Car Battery)",
+    "IGUI_GolfCart_RadialRecharge": "Recharge Golf Cart\n(%1%%)",
+    "IGUI_GolfCart_AlreadyFull": "The Golf Cart battery is already full.",
+    "IGUI_GolfCart_NoInstalledBattery": "Install a battery in the golf cart first.",
+    "IGUI_GolfCart_TurnOffFirst": "Turn off the Golf Cart before recharging.",
+    "IGUI_GolfCart_NoGenerator": "Park within %1 tiles of a running generator with fuel.",
+    "IGUI_GolfCart_NoCarBattery": "Requires a charged Car Battery in your inventory.",
+    "IGUI_GolfCart_GeneratorTooltip": "Uses fuel from a nearby running generator to recharge the cart.",
+    "IGUI_GolfCart_BatteryTooltip": "Drains %1 (%2%%) to recharge the golf cart.",
+    "IGUI_GolfCart_RechargedSay": "Golf cart charged to %1%%.",
+    "IGUI_GolfCart_DebugSpawn": "[Debug] Spawn Golf Cart",
+    "IGUI_GolfCart_DebugFindNearest": "[Debug] Teleport to Nearest Golf Cart"
+}

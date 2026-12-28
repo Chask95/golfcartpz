@@ -1,0 +1,92 @@
+module Base
+{
+    sound GolfCartEngine
+    {
+        category = Vehicle,
+        master = VehicleEngine,
+        loop = true,
+        clip
+        {
+            file = media/sound/GolfCartEngine.ogg,
+            volume = 0.22,
+            distanceMin = 2,
+            distanceMax = 18,
+        }
+    }
+
+    sound GolfCartMotorLow
+    {
+        category = Vehicle,
+        master = VehicleEngine,
+        loop = true,
+        clip
+        {
+            file = media/sound/GolfCartMotorLow.ogg,
+            volume = 0.50,
+            distanceMin = 2,
+            distanceMax = 28,
+        }
+    }
+
+    sound GolfCartMotorHigh
+    {
+        category = Vehicle,
+        master = VehicleEngine,
+        loop = true,
+        clip
+        {
+            file = media/sound/GolfCartMotorHigh.ogg,
+            volume = 0.50,
+            distanceMin = 2,
+            distanceMax = 28,
+        }
+    }
+
+    sound GolfCartEngineStart
+    {
+        category = Vehicle,
+        clip
+        {
+            file = media/sound/GolfCartEngineStart.ogg,
+            volume = 0.48,
+            distanceMin = 2,
+            distanceMax = 22,
+        }
+    }
+
+    sound GolfCartEngineTurnOff
+    {
+        category = Vehicle,
+        clip
+        {
+            file = media/sound/GolfCartEngineTurnOff.ogg,
+            volume = 0.48,
+            distanceMin = 2,
+            distanceMax = 22,
+        }
+    }
+
+    sound GolfCartIgnitionFail
+    {
+        category = Vehicle,
+        clip
+        {
+            file = media/sound/GolfCartIgnitionFail.ogg,
+            volume = 0.48,
+            distanceMin = 2,
+            distanceMax = 20,
+        }
+    }
+
+    sound GolfCartIgnitionFailNoPower
+    {
+        category = Vehicle,
+        clip
+        {
+            file = media/sound/GolfCartIgnitionFailNoPower.ogg,
+            volume = 0.40,
+            distanceMin = 2,
+            distanceMax = 16,
+        }
+    }
+}
